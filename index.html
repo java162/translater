@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <header
+      class="w-[100%] h-[60px] px-[40px] items-center flex justify-between shadow-xl"
+    >
+      <img
+        class="h-[50px]"
+        src="https://cdn.freebiesupply.com/images/thumbs/2x/google-logo.png"
+        alt=""
+      />
+      <div class="wrapper flex justify-center gap-[10px]">
+        <img
+          class="h-[30px]"
+          src="https://cdn-icons-png.flaticon.com/512/126/126472.png"
+          alt=""
+        />
+        <img
+          class="h-[35px]"
+          src="https://cdn-icons-png.flaticon.com/512/8345/8345328.png"
+          alt=""
+        />
+      </div>
+    </header>
+    <main class="flex justify-center mt-[50px]">
+      <div class="w-[50%] flex flex-col justify-center items-center">
+        <select
+          class="from w-[150px] bg-transparent text-[20px] text-blue-500 outline-none"
+          name=""
+          id=""
+        >
+          <option value="uz">Uzbek</option>
+          <option value="ru">Russian</option>
+          <option value="en">English</option>
+        </select>
+        <textarea
+          class="text w-[90%] outline-none bg-white rounded-[20px] h-[200px] border-2 border-gray-500 placeholder:text-[20px] text-[20px] text-black px-[10px] py-[10px]"
+          placeholder="Matn kiriting"
+        ></textarea>
+      </div>
+      <div class="w-[50%] flex flex-col justify-center items-center">
+        <select
+          class="to text-[20px] text-blue-500 w-[150px] bg-transparent outline-none"
+          name=""
+          id=""
+        >
+          <option value="uz">Uzbek</option>
+          <option value="ru">Russian</option>
+          <option value="en">English</option>
+        </select>
+        <textarea
+          class="translation outline-none w-[90%] bg-white rounded-[20px] h-[200px] border-2 border-gray-500 placeholder:text-[20px] text-[20px] text-black px-[10px] py-[10px]"
+          placeholder="Tarjima"
+        ></textarea>
+      </div>
+    </main>
+
+    <img
+      class="translate h-[100px] mx-auto mt-[40px]"
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Google_Translate_logo.svg/2048px-Google_Translate_logo.svg.png"
+      alt=""
+    />
+    <script src="./main.js"></script>
+    <script src="./tailwind.config.js"></script>
+  </body>
+</html>
